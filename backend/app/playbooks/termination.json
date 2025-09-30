@@ -1,0 +1,11 @@
+{
+  "clause": "termination",
+  "risks": [
+    "No for-cause termination",
+    "No cure period"
+  ],
+  "recommendations": [
+    "Add material breach clause",
+    "Introduce cure window"
+  ]
+}

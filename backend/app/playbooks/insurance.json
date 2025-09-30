@@ -1,0 +1,11 @@
+{
+  "clause": "insurance",
+  "risks": [
+    "Coverage limits unspecified",
+    "Missing proof of coverage"
+  ],
+  "recommendations": [
+    "Specify minimum coverage levels",
+    "Require certificates of insurance"
+  ]
+}
